@@ -9,7 +9,7 @@ Every repository is organised the same way: one folder per project, a writeup wi
 
 ## Recognition
 - **Champion, Cortex XSIAM capture-the-flag workshop** (April 2026): 1st of 18 participants, 27 of 28 challenges solved.
-- **15 of 16 challenges** in a timed 85-minute RF and Wi-Fi capture-the-flag final ([write-up](https://github.com/mirzaworld/wireless-rf-security/tree/main/06-final-rf-wifi-ctf)).
+- **15 of 16 challenges** in a timed 85-minute RF and Wi-Fi capture-the-flag ([write-up](https://github.com/mirzaworld/wireless-rf-security/tree/main/06-rf-wifi-ctf)).
 - **3rd in a graduate cohort** for a denial-of-service study of SQLite write-lock contention in a self-hosted Git service ([write-up](https://github.com/mirzaworld/network-security-labs/tree/main/10-dos-gitea-sqlite-contention)).
 
 ## Start here
@@ -27,7 +27,7 @@ Every repository is organised the same way: one folder per project, a writeup wi
 |---|---|:-:|---|
 | [grc-risk-advisory](https://github.com/mirzaworld/grc-risk-advisory) | Governance, risk & compliance | 9 | Quantitative risk model ($1.996M modelled risk, $356.9K reduced for $18K a year); GitLab enterprise risk programme; Equifax root causes; Capital One cloud-breach board brief; ITGC access-review audit; regulatory control mapping |
 | [network-security-labs](https://github.com/mirzaworld/network-security-labs) | Network defence & detection | 15 | Honeypot pcap triage (SMB remote commands, T1021.002); ARP poisoning and Dynamic ARP Inspection (T1557.002); 13 Suricata rules with five evasion gaps found; database-lock DoS study ranked 3rd in a graduate cohort; NetFlow monitoring |
-| [wireless-rf-security](https://github.com/mirzaworld/wireless-rf-security) | Wireless & RF security | 6 | 15 of 16 solved in a timed RF and Wi-Fi CTF final; DSSS signal measured about 9 dB below the noise floor; jamming thresholds for three jammer types; fixed-code 433 MHz replay and rolling-code fix; WPA2 assessment |
+| [wireless-rf-security](https://github.com/mirzaworld/wireless-rf-security) | Wireless & RF security | 6 | 15 of 16 solved in a timed RF and Wi-Fi CTF; DSSS signal measured about 9 dB below the noise floor; jamming thresholds for three jammer types; fixed-code 433 MHz replay and rolling-code fix; WPA2 assessment |
 | [linux-container-security-foundations](https://github.com/mirzaworld/linux-container-security-foundations) | Systems hardening | 7 | Encrypted Ubuntu build with ACL least privilege and negative tests; Ed25519 key-only SSH with verified `auth.log` evidence; Docker network isolation; TLS in a container and why the key must not be in the image; nmap discovery mapped to T1046 |
 | [applied-security-labs](https://github.com/mirzaworld/applied-security-labs) | Evidence integrity & software security | 3 | Bash chain-of-custody tool (SHA3-256, RSA signatures, verify-before-sign, tamper test recorded); setuid TOCTOU race won inside a ~600 µs window; reflected and stored XSS plus an exposed Werkzeug debugger |
 | data-structures-algorithms-c 🔒 | Systems programming | 13 | Linked lists, BSTs, graphs and ring buffers in C with explicit `malloc`/`free` ownership; gdb and Valgrind workflow; a Java text-adventure team project |
