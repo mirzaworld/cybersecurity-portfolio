@@ -3,7 +3,7 @@
 
 **Mirza Saad Ali Baig** · Governance, Risk & Compliance · Security Risk Assessment · AI Governance & Data Privacy
 
-MS Cybersecurity, Northeastern University (expected May 2027) · ISC2 Certified in Cybersecurity (CC) · IAPP AIGP in progress · Four years of regulatory and legal practice in Pakistan and the UAE · [LinkedIn](https://www.linkedin.com/in/saadmirza-grc)
+MS Cybersecurity, Northeastern University (expected May 2027) · ISC2 Certified in Cybersecurity (CC) · IAPP AIGP in progress · Four years of regulatory and legal practice in Pakistan and the UAE · [LinkedIn](https://www.linkedin.com/in/saadmirza-grc) · **[Interactive portfolio ↗](https://mirzaworld.github.io)**
 
 Every repository is organised the same way: one folder per project, a writeup with an executive summary, findings with evidence, detection and mitigation, and a mapping to NIST SP 800-53, MITRE ATT&CK, CIS or ISO controls where it applies. Evidence was sanitised before publication: personal identifiers, credentials and public addresses were removed, and screenshots that could not be cleaned were withheld.
 
